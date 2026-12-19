@@ -1,6 +1,6 @@
 
 package array;
-
+//asending 
 import java.util.Scanner;
 
 public class linearsort {
@@ -15,7 +15,7 @@ public class linearsort {
             arr[i] = sc.nextInt();
         }
 
-        for (int i = 0; i < size - 1; i++) {
+        for (int i = 0; i <= size - 2; i++) {
 
             for (int j = i + 1; j < size; j++) {
 
@@ -32,3 +32,5 @@ public class linearsort {
         }
     }
 }
+//in case of desending  if (arr[i] < arr[j]) 
+ 
