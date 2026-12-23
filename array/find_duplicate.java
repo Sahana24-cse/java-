@@ -55,7 +55,7 @@ public class find_duplicate {
 					break;
 				}
 			}
-			if(count==2) {
+			if(count==1) {
 				System.out.println(arr[i]);
 			}
 		}
